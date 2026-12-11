@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chapter 2 Study Flowchart — Discovering Physics</title>
+<style>
+:root{--ink:#25231f;--muted:#625e55;--paper:#fffdf8;--card:#fff;--line:#e9dfcc;--orange:#cf6516;--gold:#f3c44e;--blue:#28677d;--green:#187453;--red:#a1432c;--violet:#6558a6;--shadow:0 8px 24px rgba(61,42,16,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}header{background:linear-gradient(115deg,#fff3d4,#fffdf8 70%);border-bottom:4px solid var(--gold);padding:28px 0}.wrap{max-width:1050px;margin:auto;padding:0 20px}.brand{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--orange)}h1{font:300 clamp(2rem,5vw,3.1rem)/1.12 Georgia,"Times New Roman",serif;margin:.5rem 0}.lead{max-width:800px;color:var(--muted);font-size:1.05rem;margin:.6rem 0}main{padding:24px 0 44px}h2{font:1.55rem Georgia,"Times New Roman",serif;margin:0 0 10px}.mapbox,.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.mapbox{padding:12px;overflow:hidden}.concept-map{width:100%;height:auto;display:block}.concept-map .node{cursor:pointer;outline:none}.concept-map .node rect,.concept-map .node polygon{stroke-width:1.6;transition:filter .15s,stroke-width .15s}.concept-map .node:hover rect,.concept-map .node:hover polygon,.concept-map .node:focus rect,.concept-map .node:focus polygon,.concept-map .node.selected rect,.concept-map .node.selected polygon{stroke-width:3;filter:brightness(.98)}.concept-map text{pointer-events:none;font-family:system-ui,sans-serif;fill:var(--ink)}.concept-map .label{font-weight:750;font-size:16px}.concept-map .sub{font-size:12px;fill:#5f5a51}.concept-map .arrow{fill:none;stroke:#9c8b6c;stroke-width:2;marker-end:url(#arrow)}.concept-map .tag{font-size:12px;font-weight:750;fill:#745b21}.blue{fill:#eef7fa;stroke:var(--blue)}.gold{fill:#fff5dc;stroke:#bd8a1b}.green{fill:#edf8f2;stroke:var(--green)}.violet{fill:#f1effa;stroke:var(--violet)}.coral{fill:#fff0eb;stroke:var(--red)}.neutral{fill:#fff;stroke:#9e9689}.hint{font-size:.9rem;color:var(--muted);margin:8px 4px 2px}.panel{margin-top:18px;overflow:hidden;display:none}.panel.open{display:block;animation:reveal .18s ease-out}@keyframes reveal{from{opacity:.6;transform:translateY(-4px)}to{opacity:1;transform:none}}.panel-head{padding:15px 20px;background:#fff5dc;border-bottom:1px solid var(--line);display:flex;gap:15px;align-items:center;justify-content:space-between}.panel-head h2{margin:0}.ref{font-size:.82rem;font-weight:750;color:#78470f}.close{border:1px solid #d6c9ae;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;color:var(--ink);font:inherit}.panel-body{padding:18px 20px 22px}.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}.box{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fffdfa}.box h3{margin:0 0 7px;font-size:1rem;color:var(--blue)}.example{background:#fff8e8;border-color:#efd28d}.question{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}.qtext{font-weight:750;margin:0 0 9px}.question+.question{border-top:1px solid var(--line);margin-top:16px;padding-top:14px}.quiz-tag{font-size:.8rem;line-height:1.3;letter-spacing:.04em;text-transform:uppercase;color:#914609;margin:0 0 6px}.rule-note{font-size:.82rem;color:var(--muted);margin:7px 0 0}.written-check{margin:10px 0 12px;padding:10px;background:#f7f6f2;border:1px solid var(--line);border-radius:10px}.written-check label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}.written-check textarea{width:100%;resize:vertical;min-height:66px;border:1px solid #cfc6b7;border-radius:8px;padding:9px;font:inherit;color:var(--ink);background:#fff}.check-written{margin-top:7px;border:1px solid #c7b18c;border-radius:8px;padding:7px 10px;background:#fff7e8;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.response-feedback{display:none;margin-top:8px;padding:9px 10px;border-radius:8px;font-size:.9rem}.response-feedback.show{display:block}.response-feedback.good{background:#edf8f2;border-left:4px solid var(--green)}.response-feedback.prompt{background:#fff8e9;border-left:4px solid var(--orange)}.homer-invitation{margin-top:12px;padding:11px 13px;background:#f7f4ff;border:1px solid #d8d1ef;border-radius:10px}.homer-invitation p{margin:.1rem 0 .5rem;font-size:.9rem}.homer-support{margin-top:20px;padding:18px 20px;background:#f1effa;border:1px solid #d8d1ef;border-radius:14px}.homer-support h2{color:var(--violet);margin:0 0 8px}.homer-support p{font-size:.92rem}.simphy-panel{margin-top:18px;padding:16px 18px;background:#f4f8fa;border:1px solid #d2e3e8;border-radius:14px}.simphy-panel h3{margin:0 0 6px;color:var(--blue)}.simphy-panel p{margin:.35rem 0 .75rem}.simphy-frame{display:block;width:100%;height:800px;border:0;border-radius:8px;background:#fff}.simphy-panel a{font-weight:700}.ask-homer{display:inline-block;margin-top:8px;text-decoration:none;border:1px solid #c7bce5;border-radius:8px;padding:7px 11px;background:#f7f4ff;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.choices{display:grid;gap:7px}.choice{width:100%;text-align:left;background:#fff;border:1px solid #d9d0c0;border-radius:9px;padding:9px 12px;font:inherit;cursor:pointer;color:var(--ink)}.choice:hover:not(:disabled){border-color:var(--orange);background:#fffaf0}.choice:disabled{cursor:default}.choice.correct{border-color:var(--green);background:#edf8f2}.choice.wrong{border-color:var(--red);background:#fff0eb}.feedback{display:none;margin-top:10px;padding:10px 12px;border-radius:9px;background:#f3f5f6;border-left:4px solid var(--blue)}.feedback.show{display:block}.retry{display:none;margin-top:9px;background:none;border:0;padding:0;color:#8a430c;text-decoration:underline;cursor:pointer;font:inherit}.footer{color:var(--muted);font-size:.88rem;margin-top:14px}.how{margin-top:18px;padding:16px 18px;background:#f0f7f8;border-radius:14px;border:1px solid #d5e7eb}.how strong{color:var(--blue)}.faq-block{margin-top:14px;padding:12px 14px;background:#fbf8ef;border:1px solid #eadfbe;border-radius:11px}.faq-block h3{margin:0 0 5px;color:#78470f;font-size:1rem}.faq-intro{margin:0 0 8px;color:var(--muted);font-size:.88rem}.faq-item{border-top:1px solid #eadfbe;padding:8px 0}.faq-item:first-of-type{border-top:0}.faq-item summary{cursor:pointer;font-weight:700;color:#37332a}.faq-item summary:hover{color:var(--orange)}.faq-answer{padding:5px 0 0 14px;color:#48443c}.faq-answer p{margin:.25rem 0;font-size:.92rem}
+@media(max-width:700px){.simphy-frame{height:700px}.two-col{grid-template-columns:1fr}.mapbox{padding:4px}.concept-map .label{font-size:19px}.concept-map .sub{font-size:15px}}
+.jump{margin:1rem 0}.jump label{font-weight:700}.jump select{max-width:100%;padding:.45rem;font:inherit}.routes{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.2rem 0}.routes button{background:#eef7fa;color:#174e61}.panel-head h2:focus-visible{outline:2px solid #28677d}@media(prefers-reduced-motion:reduce){.panel.open{animation:none}}
+.sim-window{width:100%;max-width:660px;aspect-ratio:11/8;position:relative;overflow:hidden;margin:.75rem 0;border-radius:8px;background:white}.sim-window .simphy-frame{position:absolute;inset:0;width:1100px;height:800px;transform:scale(var(--sim-scale,.6));transform-origin:top left}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand">Discovering Physics with Experiments</div>
+  <h1>Chapter 2 · Forces<br><span style="color:var(--orange)">Study Flowchart</span></h1>
+  <p class="lead">Explore the cornerstone of Newtonian mechanics: contact forces (such as friction), forces at a distance (such as gravity), interactions between objects, and the ramifications of Newton’s law for a system of objects such as momentum. Select a branch to follow the chapter’s experiments and questions.</p>
+</div></header>
+<main class="wrap">
+  <h2>Choose your path through the chapter</h2>
+  <div class="mapbox">
+    <svg class="concept-map" viewBox="0 0 1000 700" role="group" aria-label="Interactive Chapter 2 forces study flowchart">
+      <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9c8b6c"/></marker></defs>
+      <path class="arrow" d="M500 83V112"/><path class="arrow" d="M500 185V215"/>
+      <path class="arrow" d="M500 282C420 300 190 297 190 330"/><path class="arrow" d="M500 282C500 303 500 305 500 330"/><path class="arrow" d="M500 282C580 300 810 297 810 330"/>
+      <path class="arrow" d="M500 282C400 390 190 410 190 490"/><path class="arrow" d="M500 282C600 390 810 410 810 490"/>
+      <g class="node" id="n-start" tabindex="0" role="button" aria-label="Start with an object or system" onclick="showNode('start')">
+        <rect class="neutral" x="300" y="18" width="400" height="65" rx="16"/><text class="label" x="500" y="46" text-anchor="middle">Start with an object or a system</text><text class="sub" x="500" y="67" text-anchor="middle">What is changing? What is interacting with it?</text>
+      </g>
+      <g class="node" id="n-method" tabindex="0" role="button" aria-label="Use the chapter's force reasoning method" onclick="showNode('method')">
+        <rect class="blue" x="300" y="112" width="400" height="73" rx="16"/><text class="label" x="500" y="143" text-anchor="middle">Build the force picture</text><text class="sub" x="500" y="165" text-anchor="middle">Interactions · axes · components · resulting motion</text>
+      </g>
+      <g class="node" id="n-core" tabindex="0" role="button" aria-label="Newton's law, mass, weight, and diagrams" onclick="showNode('core')">
+        <rect class="gold" x="355" y="215" width="290" height="67" rx="16"/><text class="label" x="500" y="244" text-anchor="middle">What forces act?</text><text class="sub" x="500" y="265" text-anchor="middle">Choose axes, then examine each component</text>
+      </g>
+      <g class="node" id="n-contact" tabindex="0" role="button" aria-label="Contact and resistive forces" onclick="showNode('contact')">
+        <rect class="coral" x="45" y="330" width="290" height="112" rx="16"/><text class="label" x="190" y="365" text-anchor="middle">Contact &amp; resistance</text><text class="sub" x="190" y="389" text-anchor="middle">Friction · air drag · spring force</text><text class="sub" x="190" y="411" text-anchor="middle">Sections 2-3–2-5</text>
+      </g>
+      <g class="node" id="n-connected" tabindex="0" role="button" aria-label="Connected objects and pulleys" onclick="showNode('connected')">
+        <rect class="green" x="355" y="330" width="290" height="112" rx="16"/><text class="label" x="500" y="365" text-anchor="middle">Connected objects</text><text class="sub" x="500" y="389" text-anchor="middle">Pulleys · common acceleration · systems</text><text class="sub" x="500" y="411" text-anchor="middle">Sections 2-6 &amp; 2-8</text>
+      </g>
+      <g class="node" id="n-circular" tabindex="0" role="button" aria-label="Forces in circular motion" onclick="showNode('circular')">
+        <rect class="violet" x="665" y="330" width="290" height="112" rx="16"/><text class="label" x="810" y="365" text-anchor="middle">Forces in circular motion</text><text class="sub" x="810" y="389" text-anchor="middle">Radial and tangential forces</text><text class="sub" x="810" y="411" text-anchor="middle">Section 2-7</text>
+      </g>
+      <g class="node" id="n-momentum" tabindex="0" role="button" aria-label="Momentum conservation in a collision" onclick="showNode('momentum')">
+        <rect class="gold" x="45" y="490" width="290" height="112" rx="16"/><text class="label" x="190" y="525" text-anchor="middle">Momentum in a collision</text><text class="sub" x="190" y="549" text-anchor="middle">X-momentum of the two blocks</text><text class="sub" x="190" y="571" text-anchor="middle">Experiment 2-9.2</text>
+      </g>
+      <g class="node" id="n-frames" tabindex="0" role="button" aria-label="Accelerating frames and pseudo-forces" onclick="showNode('frames')">
+        <rect class="coral" x="665" y="490" width="290" height="112" rx="16"/><text class="label" x="810" y="525" text-anchor="middle">Accelerating observers</text><text class="sub" x="810" y="549" text-anchor="middle">Reference frames · pseudo-forces</text><text class="sub" x="810" y="571" text-anchor="middle">Section 2-13</text>
+      </g>
+    </svg>
+  </div>
+  <div class="jump"><label for="topics">Jump to a topic</label> <select id="topics"><option value="">Choose a topic…</option></select></div>
+  <p class="hint">Select a box or use the topic menu. Use Tab and Enter/Space if navigating with a keyboard.</p>
+  <div id="panel" class="panel" aria-live="polite"></div>
+  <section id="homerSupport" class="homer-support">
+    <h2>Homer · guided follow-up</h2>
+    <p>After making a prediction, ask Homer for a hint or a follow-up question. To get feedback on your written reasoning, paste it into Homer’s chat.</p>
+    <script src="https://studio.pickaxe.co/api/embed/bundle.js" defer></script>
+    <div id="deployment-9c59d6c8-35c9-4e00-995a-d2c3a72f7091"></div>
+  </section>
+  <div class="how"><strong>From the preface:</strong> “This book is not about ‘here’s x and y, solve for z’; it is about exploring and discovering, so you can indulge in your personal eureka moment in Physics.”</div>
+  <p class="footer">References use the book’s Chapter 2 section and experiment labels; reflowable EPUB page numbers vary by device.</p>
+</main>
+
+<script>
+const N={
+ "start": {
+  "title": "Begin with the object or system",
+  "ref": "Chapter 2 opening · Experiment 2-8.1",
+  "idea": "Chapter 2 is the cornerstone of Newtonian mechanics. It explores contact forces (such as friction), forces at a distance (such as gravity), interactions between objects, and the ramifications of Newton’s law for a system of objects such as momentum. Action-reaction forces act on pairs of objects, not on one individual object.",
+  "example": "The applied force in Experiment 2-8.1 is 2 N. For all three boxes together, the total mass is 4.5 kg. On the smooth horizontal surface their acceleration is 2/4.5 ≈ 0.44 m/s² to the right.",
+  "practice": [
+   [
+    "Push the first of the three boxes to the right. Which boxes will have the same acceleration while they stay in contact? What forces would you draw if you chose only the last box?",
+    "All three boxes accelerate together. For the last box, draw its weight, the normal force from the surface, and the push from the neighboring box. For all three boxes together, the pushes between neighbors cancel in pairs."
+   ]
+  ],
+  "simUrl": "https://simphy.com/usersimulation?system-forces1-ssim-58095",
+  "simExp": "Experiment 2-8.1 · Three boxes in contact"
+ },
+ "method": {
+  "title": "Build the force picture before calculating",
+  "ref": "Chapter 2 opening · Sections 2-1 and 2-2 · Experiments 2-1.1–2-2.4",
+  "idea": "Choose the box as your object. Draw the forces acting on it: its weight downward, the normal force from the surface upward, and the applied force at its given angle. Choose horizontal and vertical axes, then apply Newton’s law along each axis.",
+  "example": "In Experiment 2-1.1, the applied force F makes an angle θ with the horizontal. Its horizontal component is F cos θ. On the smooth surface this gives aₓ = F cos θ / m. Run SimPHY and compare your result with the x-acceleration in the data window.",
+  "practice": [
+   [
+    "Pull a box along a smooth horizontal surface. Keep the pulling force the same and tilt it farther upward. While the box stays in contact, what happens to its horizontal acceleration and to the normal force?",
+    "A steeper pull has a smaller horizontal component, so the box accelerates less along the surface. The larger upward component supports more of its weight, so the normal force decreases."
+   ]
+  ],
+  "simUrl": "https://simphy.com/usersimulation?newton-i-101-58858",
+  "simExp": "Experiment 2-1.1 · A force applied at an angle"
+ },
+ "core": {
+  "title": "Newton’s law & the force of weight",
+  "ref": "Sections 2-1 and 2-2 · Experiments 2-1.1–2-2.12",
+  "idea": "Weight is always vertical. On an inclined plane, the x-axis parallel to the plane is convenient because it is the direction of potential motion. The normal force is exerted from the surface to the box and is always perpendicular to the contact surface. When there is no acceleration perpendicular to the surface, the normal force counters that component of the weight.",
+  "example": "For the smooth inclined plane in Experiment 2-2.1, choose x along the plane and y perpendicular to it. The weight component along x produces acceleration down the plane; along y, the normal force counters the weight component because the box is not moving or accelerating in that direction.",
+  "practice": [
+   [
+    "Look at the axes in the simulation. Predict the x-acceleration for a plane at angle θ above the horizontal. If you turn the axes so x is horizontal, will SimPHY give the same x-reading?",
+    "With x along the plane, the acceleration has magnitude g sin θ. Its horizontal component has magnitude g sin θ cos θ. The choice of axes changes the reading for x. The box follows the same motion."
+   ],
+   [
+    "At the highest point of a vertical launch, the speed is zero. Draw the force of weight there and write Newton’s law. Which quantity would you need to know if you repeated the experiment at another location?",
+    "The weight is mg downward. Dividing by the mass gives the local gravitational acceleration. The launching speed determines how high the object goes."
+   ],
+   [
+    "In Experiment 2-2.5 in the book, an object starts from rest above the ground. The slider changes the coefficient of the increasing horizontal force. Before you run it, predict what you will see in the time-to-ground readings for different coefficients.",
+    "Along the vertical the object is in free fall. It starts from the same height with zero vertical speed each time. This is the motion independence you saw in the previous chapter. Compare the time-to-ground in SimPHY’s data window."
+   ]
+  ],
+  "simUrl": "https://simphy.com/usersimulation?fbd-plane1-96132",
+  "simExp": "Experiment 2-2.2 · Axes along the smooth incline"
+ },
+ "contact": {
+  "title": "Newton’s friction, air drag & the spring force",
+  "ref": "Sections 2-3–2-5 · Experiments 2-3.1–2-5.3",
+  "idea": "In Experiment 2-3.3, slowly move the slider to the left, to lower values of μ. Keep an eye on the speed graph. Look for the “sweet spot” where the box starts sliding down the plane.",
+  "example": "Choose the x-axis along the plane, positive downhill. For a box sliding down, Newton’s law gives ma = mg sin θ − μmg cos θ, with θ measured from the ground. At the threshold, μ = tan θ. The book calls this the minimum value of the friction coefficient that can keep the box from sliding down.",
+  "practice": [
+   [
+    "Leave the slider where it is for now. Run the simulation and observe what happens. If the box stays put, can you work backwards from that observation alone to find μ? What reading would let you estimate the angle of the plane?",
+    "Several values of μ can keep the box from sliding down. Slowly lower μ until the speed graph first shows motion. Use that threshold reading to estimate the angle of the plane from θ = arctan μ."
+   ],
+   [
+    "In Experiment 2-3.2, use the contour plot in the book. Choose a value of μ greater than one. Can you find an angle at which the box still accelerates down the plane? What happens at the angle where the acceleration becomes zero if the box is already sliding down?",
+    "Compare sin θ with μ cos θ. As the plane gets steeper, the downhill component of the weight increases and the normal force decreases. At tan θ = μ the two forces along the plane balance. A box already sliding down then covers distance at constant speed."
+   ],
+   [
+    "In Experiment 2-3.5 in the book, a 1 kg box is resting on a rough horizontal surface. A horizontal force increases with time. Which instant on SimPHY’s graph would you use to estimate the friction coefficient between the object and the floor?",
+    "Read the time when the box starts moving. Use the applied force at that time and the normal force mg to estimate μ. Compare that estimate with the friction coefficient used while the box is moving."
+   ]
+  ],
+  "simUrl": "https://simphy.com/usersimulation?friction-coef-inclined-28126",
+  "simExp": "Experiment 2-3.3 · Friction on an inclined plane"
+ },
+ "connected": {
+  "title": "Discover pulleys & systems of point masses",
+  "ref": "Sections 2-6 and 2-8 · Experiments 2-6.1–2-6.7 and 2-8.1–2-8.7",
+  "idea": "In Experiment 2-6.1, choose the x-axis along the horizontal for the object on the left and the vertical axis for the hanging object on the right. While the system moves, the string does not break or slack. The two objects travel the same distance in the same time.",
+  "example": "Keep friction out of the picture. Call the mass on the horizontal surface m₁ and the hanging mass m₂. Along the direction of motion, T = m₁a and m₂g − T = m₂a. Add the two equations to cancel the tension. The acceleration is a = m₂g/(m₁ + m₂).",
+  "practice": [
+   [
+    "Run the simulation, wait for the jittering to smooth out, and pause before the hanging object hits the ground. Compare the two acceleration plots. Why can you use the same acceleration magnitude in both equations?",
+    "Look at the string. Whatever length moves past the pulley on one side must move past it on the other. The object on the left accelerates along the horizontal while the hanging object accelerates down."
+   ],
+   [
+    "In Experiment 2-6.2 in the book, one box sits on a smooth table and an identical box hangs over the pulley. Replace the hanging box with a downward pull equal to its weight. What changes for the box on the table?",
+    "Originally the hanging weight accelerated two boxes. The same applied pull now accelerates only the box on the table. With an ideal string and pulley, its acceleration doubles."
+   ],
+   [
+    "Keep the hanging mass the same and keep friction out of the picture. From the expression for acceleration, what would you predict if the towed object on the left were much more massive?",
+    "The hanging weight is still m₂g. The mass being accelerated is m₁ + m₂. Increasing the towed mass makes the acceleration smaller. You can then use T = m₁a to find the tension."
+   ]
+  ],
+  "simUrl": "https://simphy.com/usersimulation?pulley-1-53680",
+  "simExp": "Experiment 2-6.1 · Simple pulley"
+ },
+ "circular": {
+  "title": "Rotating point masses",
+  "ref": "Section 2-7 · Experiments 2-7.1–2-7.3",
+  "idea": "Choose the radial direction along the string and the tangential direction perpendicular to it. For the stone moving in a vertical circle, resolve the weight along these two directions. The net inward force changes the direction of motion. The tangential force changes the speed.",
+  "example": "At an arbitrary position of the stone, use the string as the radial axis and the perpendicular direction as the tangential axis. Resolve the weight; tension lies along the radial axis. Apply Newton’s law in both directions.",
+  "practice": [
+   [
+    "Pause Experiment 2-7.2 at the bottom of the circle and again with the taut string horizontal. Draw the inward direction and the tangent at each point. Which force components change when you move from one position to the other? Use the speed graph to account for the tension reading.",
+    "At the bottom the inward direction is up, so T − mg = mv²/r. At the side the inward direction is horizontal, so T = mv²/r there and gravity acts along the tangent. Use the speed at each position. Changing the mass or speed changes the required inward force, and changing position changes how much of the weight points along the radius."
+   ],
+   [
+    "In Experiment 2-7.3 in the book, look at the car from above as it moves around a circle. Draw the weight and the normal force first. Where are the forces responsible for keeping the car moving in a circle? What changes if the car takes the same turn faster?",
+    "Weight and the normal force act in the vertical direction. On the level road, friction points toward the center of the turn. For the same radius, a higher speed requires a larger inward force, mv²/r."
+   ]
+  ],
+  "simUrl": "https://simphy.com/usersimulation?centripetal-forces-example-60533",
+  "simExp": "Experiment 2-7.2 · Stone on a string in a vertical circle"
+ },
+ "momentum": {
+  "title": "Momentum conservation in a collision",
+  "ref": "Section 2-9 · Experiment 2-9.2",
+  "idea": "Choose both blocks as your system. Take motion to the right as positive and keep that convention throughout. During contact the blocks exert equal and opposite forces on each other. With zero net external horizontal force, the total X-momentum of the two blocks stays the same before, during, and after the collision.",
+  "example": "The small block has a mass of 1 kg and moves to the left at 3 m/s. The 3 kg block is initially at rest. Before contact their total X-momentum is (1 kg)(−3 m/s) + (3 kg)(0 m/s) = −3 kg·m/s. The minus sign tells us the system’s momentum points to the left.",
+  "practice": [
+   [
+    "The small block rebounds to the right. Which way must the large block move? Run SimPHY until about one second after the collision. Hover over each graph, read the two speeds and their directions, and use them to check your prediction.",
+    "The large block must move left and carry enough leftward momentum to account for the small block moving right. The book reports 0.375 m/s to the right for the small block and about 1.13 m/s to the left for the large block. Using those rounded readings gives (1)(0.375) + (3)(−1.13) = −3.015 kg·m/s, approximately the initial −3 kg·m/s."
+   ],
+   [
+    "What happens to the system’s X-momentum while the blocks are still touching? Plot X-momentum for both blocks. Widen the data window and pause during contact. Read both graphs at the same instant and add the values.",
+    "The small block gains rightward momentum while the large block gains an equal amount of leftward momentum. Their individual readings change throughout contact, but their sum stays at −3 kg·m/s. Try a second instant during contact to check."
+   ]
+  ],
+  "simUrl": "https://simphy.com/usersimulation?collision-1a-87224",
+  "simExp": "Experiment 2-9.2 · Collision of two blocks"
+ },
+ "frames": {
+  "title": "Newton’s law & pseudo-forces",
+  "ref": "Section 2-13 · Experiments 2-13.1–2-13.6",
+  "idea": "Chapter 2-13 introduces pseudo-forces for an observer in an accelerating reference frame. The pseudo-force points opposite the acceleration of that frame. In Experiment 2-13.1, the box compresses the spring as if a force were pushing it; this is the pseudo-force.",
+  "example": "In the car’s frame, the box compresses the spring. At the new equilibrium, the spring force balances the pseudo-force, which points opposite the car’s acceleration.",
+  "practice": [
+   [
+    "From inside the car, the box compresses the spring as the car accelerates forward. When the box stays at a fixed position relative to the car, which way does the spring push it? How would someone on the ground explain the same motion?",
+    "The spring pushes the box forward. The ground observer sees that force accelerate the box with the car. In the accelerating car’s frame the box is at rest relative to the car, and the backward pseudo-force balances the forward spring force."
+   ]
+  ],
+  "simUrl": "https://simphy.com/usersimulation?pseudo-sled-spring-85948",
+  "simExp": "Experiment 2-13.1 · Spring in an accelerating car"
+ }
+};
+const paths={
+ start:[['method','Draw the forces on your system']],
+ method:[['core','Resolve forces along your axes']],
+ core:[['contact','Do surfaces, air, or a spring exert a force?'],['connected','Does a string constrain the motion?'],['circular','Does the path curve?'],['momentum','Does momentum transfer between objects?'],['frames','Is the observer accelerating?']],
+ connected:[['momentum','Consider both objects as a system']]
+};
+const picker=document.getElementById('topics');
+for(const [key,topic] of Object.entries(N)) picker.add(new Option(topic.title,key));
+picker.addEventListener('change',()=>{if(picker.value)showNode(picker.value)});
+function nextTopics(id){
+ const links=paths[id]||[];
+ if(!links.length)return '';
+ return '<nav class="routes" aria-label="Continue through the flowchart">'+links.map(([key,label])=>`<button type="button" class="close" onclick="showNode('${key}')">${label} →</button>`).join('')+'</nav>';
+}
+const simObserver=new ResizeObserver(entries=>{
+ for(const {target,contentRect} of entries)target.style.setProperty('--sim-scale',String(contentRect.width/1100));
+});
+let active=null;
+function practicePanel(items){
+ return items.map(([prompt,reason])=>`<section class="question"><p class="qtext">${prompt}</p><details class="faq-item"><summary>Compare your reasoning</summary><p>${reason}</p></details></section>`).join('');
+}
+function showNode(id){const d=N[id];if(!d)return;document.querySelectorAll('.node').forEach(n=>n.classList.remove('selected'));const node=document.getElementById('n-'+id);if(node)node.classList.add('selected');simObserver.disconnect();active=id;picker.value=id;const p=document.getElementById('panel');p.innerHTML=`<div class="panel-head"><div><h2 tabindex="-1">${d.title}</h2><div class="ref">${d.ref}</div></div><button class="close" type="button" onclick="closePanel()" aria-label="Close topic">Close ×</button></div><div class="panel-body"><div class="two-col"><div class="box"><h3>Idea to follow</h3><p>${d.idea}</p><div class="box example"><h3>Worked example</h3><p>${d.example}</p></div></div><div class="box"><h3>Predict and explain</h3>${practicePanel(d.practice)}</div></div>${d.simUrl?`<section class="simphy-panel"><h3>SimPhy · ${d.simExp}</h3><p>Make your prediction, then run the simulation and compare it with SimPHY’s data.</p><div class="sim-window"><iframe class="simphy-frame" src="${d.simUrl}" title="SimPhy simulation for ${d.simExp}" loading="lazy" scrolling="no" allowfullscreen></iframe></div><p>see book's referenced experiment for more info</p><p><a href="${d.simUrl}" target="_blank" rel="noopener">Open the simulation in a new tab</a></p></section>`:''}${nextTopics(id)}<p class="footer">Read the cited section and experiment in the book. Record your prediction before opening the explanation.</p></div>`;p.className='panel open';const frameBox=p.querySelector('.sim-window');if(frameBox){frameBox.style.setProperty('--sim-scale',String(frameBox.clientWidth/1100));simObserver.observe(frameBox);}p.querySelector('h2').focus();}
+function closePanel(){simObserver.disconnect();const origin=document.getElementById('n-'+active)||picker;picker.value='';origin.focus();active=null;document.querySelectorAll('.node').forEach(n=>n.classList.remove('selected'));const p=document.getElementById('panel');p.className='panel';p.innerHTML='';}
+document.querySelectorAll('.node').forEach(n=>n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showNode(n.id.slice(2))}}));
+</script>
+</body>
+</html>
